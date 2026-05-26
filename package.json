@@ -1,0 +1,16 @@
+{
+  "name": "url-shortener-monorepo",
+  "version": "1.0.0",
+  "description": "Monorepo for URL Shortener with Analytics",
+  "scripts": {
+    "install:backend": "cmd.exe /c \"cd backend && npm install\"",
+    "install:frontend": "cmd.exe /c \"cd frontend && npm install --legacy-peer-deps\"",
+    "install-all": "npm run install:backend && npm run install:frontend",
+    "dev:backend": "cmd.exe /c \"cd backend && npm run dev\"",
+    "dev:frontend": "cmd.exe /c \"cd frontend && npm run dev\"",
+    "dev": "npx concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
